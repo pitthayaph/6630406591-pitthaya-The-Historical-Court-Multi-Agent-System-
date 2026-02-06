@@ -151,7 +151,7 @@ court_reports/<TOPIC>.txt
 
 ตัวอย่าง:
 ```
-court_reports/Genghis_Khan.txt
+court_reports/นายขนมต้ม.txt
 court_reports/Cold_War.txt
 ```
 
@@ -172,7 +172,7 @@ court_reports/Cold_War.txt
 
 ```python
 state = {
-    "TOPIC": "Genghis Khan",
+    "TOPIC": "Prajaotak",
     "pos_data": [...],
     "neg_data": [...],
     "judge_log": [
